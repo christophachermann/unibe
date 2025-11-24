@@ -1,0 +1,7 @@
+groesse	altersgr	npolicen	nschaeden
+klein	1	500	42
+mittel	1	1200	37
+gross	1	100	1
+klein	2	400	101
+mittel	2	500	73
+gross	2	300	14

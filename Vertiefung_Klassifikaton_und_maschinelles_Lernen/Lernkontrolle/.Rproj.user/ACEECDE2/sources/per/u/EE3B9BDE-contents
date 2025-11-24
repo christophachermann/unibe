@@ -1,0 +1,51 @@
+# plot lineare gleichung
+
+library(ggplot2)
+
+#define equation
+my_equation1 <- function(x){(x-6)/2}
+my_equation2 <- function(x){-(-1/2*x)+4}
+
+#plot equation
+ggplot(data.frame(x=c(-10, 10)), aes(x=x)) + 
+  stat_function(fun=my_equation1) +
+  stat_function(fun=my_equation2)
+
+
+solve(5, 100)
+
+
+# R program to illustrate
+# solve function
+
+# Create 3 different vectors 
+# using combine method. 
+a1 <- c(3, 2, 5) 
+a2 <- c(2, 3, 2) 
+a3 <- c(5, 2, 4) 
+
+# bind the three vectors into a matrix  
+# using rbind() which is basically 
+# row-wise binding
+A <- rbind(a1, a2, a3) 
+rowMeans (A)
+colMeans(A)
+
+# print the original matrix 
+print(A) 
+
+# Use the solve() function  
+# to calculate the inverse
+T1 <- solve(A) 
+
+T1 * A * T1
+
+# print the inverse of the matrix
+print(T1)
+
+equation.matrix = matrix(
+  c(1, -2,
+    3, 1), 2, 2, byrow=TRUE)
+equation.y = c(6,4)
+sol = solve(equation.matrix, equation.y)
+sol

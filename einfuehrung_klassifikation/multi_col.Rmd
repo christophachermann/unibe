@@ -1,0 +1,38 @@
+---
+output:
+  pdf_document:
+    keep_tex: true
+header-includes:
+  - \usepackage{multicol}
+---
+
+# Beispiel für eine Tabelle in 2 Spalten und Textspalten
+
+\begin{multicols}{2}
+
+## Textspalte 1
+
+Hier ist ein Beispieltext für die erste Spalte.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas at mollis justo. Nunc vitae augue eget tellus suscipit bibendum. Duis feugiat venenatis ipsum, non laoreet metus congue a. Aliquam erat volutpat. Sed eget ligula eget augue posuere pharetra. Nullam malesuada urna sit amet ex vulputate fringilla.
+
+## Tabelle
+
+Wir erstellen eine Tabelle mit einigen Beispielwerten:
+
+```{r table}
+library(knitr)
+library(kableExtra)
+
+# Beispiel-Daten
+daten <- data.frame(
+  Gruppe = c("A", "B", "C", "D", "E", "F"),
+  Messung1 = c(10, 15, 12, 8, 7, 9),
+  Messung2 = c(8, 9, 11, 13, 14, 12)
+)
+
+# Tabelle erstellen und formatieren
+kable(daten, format = "latex", booktabs = TRUE, caption = "Beispiel-Tabelle") %>%
+  kable_styling(full_width = FALSE) %>%
+  column_spec(1, width = "1cm") %>%
+  column_spec(c(2,3), width = "2cm")

@@ -1,0 +1,545 @@
+horse	treatment	phase	photo.no	side	qualitative	white.present	number	markedness	shape.of.eye.lid	angle	gender	breed	dob																							
+Damiano	positive 1	control	1	left	medium	yes	1	strong	strongly	31.04	Stallion	FM	2004																							
+Damiano	positive 1	control	2	left	medium	yes	1	strong	weakly	34.37	Stallion	FM	2004																							
+Damiano	positive 1	control	3	left	medium	yes	1	weak	weakly	30.91	Stallion	FM	2004																							
+Damiano	positive 1	control	4	left	medium	no	1	weak	weakly	28.14	Stallion	FM	2004																							
+Damiano	negative 1	control	1	left	medium	no	n.a.	weak	weakly	32.18	Stallion	FM	2004																							
+Damiano	negative 1	control	2	right	strong	yes	n.a.	n.a.	strongly	n.a.	Stallion	FM	2004																							
+Damiano	negative 1	control	3	right	medium	yes	1	weak	weakly	32.78	Stallion	FM	2004																							
+Damiano	negative 1	control	4	left	medium	no	n.a.	weak	weakly	31.43	Stallion	FM	2004																							
+Damiano	positive 2	control	1	right	no	no	0	no	weakly	0	Stallion	FM	2004																							
+Damiano	positive 2	control	2	right	no	yes	0	no	weakly	0	Stallion	FM	2004																							
+Damiano	positive 2	control	3	right	no	yes	0	no	strongly	0	Stallion	FM	2004																							
+Damiano	positive 2	control	4	right	no	yes	0	no	weakly	0	Stallion	FM	2004																							
+Damiano	negative 2	control	1	left	medium	yes	1	n.a.	weakly	n.a.	Stallion	FM	2004																							
+Damiano	negative 2	control	2	n.a.		n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	2004																							
+Damiano	negative 2	control	3	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	2004																							
+Damiano	negative 2	control	4	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	2004																							
+Damiano	positive 1	treatment	1	left	medium	yes	1	weak	weakly	24.93	Stallion	FM	2004																							
+Damiano	positive 1	treatment	2	left	medium	no	1	weak	strongly	33.29	Stallion	FM	2004																							
+Damiano	positive 1	treatment	3	left	medium	no	1	weak	weakly	37.34	Stallion	FM	2004																							
+Damiano	positive 1	treatment	4	left	medium	no	1	weak	strongly	33.38	Stallion	FM	2004																							
+Damiano	negative 1	treatment	1	right	no	no	0	no	weakly	0	Stallion	FM	2004																							
+Damiano	negative 1	treatment	2	right	medium	no	2	weak	strongly	31.31	Stallion	FM	2004																							
+Damiano	negative 1	treatment	3	left	no	no	0	no	weakly	0	Stallion	FM	2004																							
+Damiano	negative 1	treatment	4	left	no	no	0	no	weakly	0	Stallion	FM	2004																							
+Damiano	positive 2	treatment	1	right	medium	no	n.a.	weak	strongly	n.a.	Stallion	FM	2004																							
+Damiano	positive 2	treatment	2	right	medium	no	3	weak	strongly	32.23	Stallion	FM	2004																							
+Damiano	positive 2	treatment	3	right	medium	no	n.a.	weak	strongly	n.a.	Stallion	FM	2004																							
+Damiano	positive 2	treatment	4	right	medium	no	n.a.	weak	weakly	n.a.	Stallion	FM	2004																							
+Damiano	negative 2	treatment	1	right	medium	yes	n.a.	weak	weakly	n.a.	Stallion	FM	2004																							
+Damiano	negative 2	treatment	2	right	no	yes	0	no	weakly	0	Stallion	FM	2004																							
+Damiano	negative 2	treatment	3	right	no	yes	0	no	weakly	0	Stallion	FM	2004																							
+Damiano	negative 2	treatment	4	right	no	no	0	no	round	0	Stallion	FM	2004																							
+Demetrius	positive 1	control	1	left	medium	yes	n.a.	weak	round	19.34	Stallion	Hanoverian	2008																							
+Demetrius	positive 1	control	2	left	medium	yes	2	weak	round	15.13	Stallion	Hanoverian	2008																							
+Demetrius	positive 1	control	3	left	strong	yes	4	strong	weakly	23.06	Stallion	Hanoverian	2008																							
+Demetrius	positive 1	control	4	left	medium	yes	2	weak	round	20.63	Stallion	Hanoverian	2008																							
+Demetrius	negative 1	control	1	left	medium	no	3	weak	weakly	23.55	Stallion	Hanoverian	2008																							
+Demetrius	negative 1	control	2	left	strong	yes	4	strong	weakly	24.21	Stallion	Hanoverian	2008																							
+Demetrius	negative 1	control	3	left	medium	yes	3	strong	weakly	25.3	Stallion	Hanoverian	2008																							
+Demetrius	negative 1	control	4	left	medium	yes	3	strong	weakly	26.12	Stallion	Hanoverian	2008																							
+Demetrius	positive 2	control	1	left	medium	no	4	weak	round	16.19	Stallion	Hanoverian	2008																							
+Demetrius	positive 2	control	2	left	no	no	0	no	round	0	Stallion	Hanoverian	2008																							
+Demetrius	positive 2	control	3	left	no	yes	0	no	round	0	Stallion	Hanoverian	2008																							
+Demetrius	positive 2	control	4	left	no	no	0	no	round	0	Stallion	Hanoverian	2008																							
+Demetrius	negative 2	control	1	left	medium	no	4	strong	weakly	27.32	Stallion	Hanoverian	2008																							
+Demetrius	negative 2	control	2	left	medium	yes	4	weak	weakly	25.02	Stallion	Hanoverian	2008																							
+Demetrius	negative 2	control	3	left	medium	yes	3	strong	weakly	25.71	Stallion	Hanoverian	2008																							
+Demetrius	negative 2	control	4	left	medium	yes	3	weak	round	23.51	Stallion	Hanoverian	2008																							
+Demetrius	positive 1	treatment	1	right	strong	no	4	weak	weakly	32.84	Stallion	Hanoverian	2008																							
+Demetrius	positive 1	treatment	2	right	medium	yes	2	strong	weakly	23.13	Stallion	Hanoverian	2008																							
+Demetrius	positive 1	treatment	3	right	strong	yes	3	strong	weakly	26.81	Stallion	Hanoverian	2008																							
+Demetrius	positive 1	treatment	4	right	strong	yes	3	strong	weakly	30.61	Stallion	Hanoverian	2008																							
+Demetrius	negative 1	treatment	1	left	strong	yes	4	n.a.	weakly	34.92	Stallion	Hanoverian	2008																							
+Demetrius	negative 1	treatment	2	left	strong	yes	4	weak	weakly	27.68	Stallion	Hanoverian	2008																							
+Demetrius	negative 1	treatment	3	left	strong	yes	4	strong	weakly	26.62	Stallion	Hanoverian	2008																							
+Demetrius	negative 1	treatment	4	left	strong	no	4	strong	weakly	27.45	Stallion	Hanoverian	2008																							
+Demetrius	positive 2	treatment	1	left	no	no	0	no	weakly	0	Stallion	Hanoverian	2008																							
+Demetrius	positive 2	treatment	2	left	no	yes	0	no	round	0	Stallion	Hanoverian	2008																							
+Demetrius	positive 2	treatment	3	left	no	yes	0	no	round	0	Stallion	Hanoverian	2008																							
+Demetrius	positive 2	treatment	4	left	no	yes	0	no	round	0	Stallion	Hanoverian	2008																							
+Demetrius	negative 2	treatment	1	left	medium	yes	4	weak	round	17.69	Stallion	Hanoverian	2008																							
+Demetrius	negative 2	treatment	2	left	strong	yes	5	strong	round	25.38	Stallion	Hanoverian	2008																							
+Demetrius	negative 2	treatment	3	left	medium	yes	n.a.	weak	weakly	18.51	Stallion	Hanoverian	2008																							
+Demetrius	negative 2	treatment	4	left	medium	no	4	weak	weakly	22.49	Stallion	Hanoverian	2008																							
+Eclar	positive 1	control	1	right	no	no	0	no	round	0	Stallion	FM	1994																							
+Eclar	positive 1	control	2	right	no	no	0	no	round	0	Stallion	FM	1994																							
+Eclar	positive 1	control	3	right	no	no	0	no	round	0	Stallion	FM	1994																							
+Eclar	positive 1	control	4	right	no	yes	0	no	round	0	Stallion	FM	1994																							
+Eclar	negative 1	control	1	right	no	yes	0	no	round	0	Stallion	FM	1994																							
+Eclar	negative 1	control	2	right	no	no	0	no	weakly	0	Stallion	FM	1994																							
+Eclar	negative 1	control	3	right	no	no	0	no	weakly	0	Stallion	FM	1994																							
+Eclar	negative 1	control	4	right	no	yes	0	no	round	0	Stallion	FM	1994																							
+Eclar	positive 2	control	1	right	no	no	0	weak	weakly	0	Stallion	FM	1994																							
+Eclar	positive 2	control	2	right	no	no	0	no	round	0	Stallion	FM	1994																							
+Eclar	positive 2	control	3	right	no	no	0	no	weakly	0	Stallion	FM	1994																							
+Eclar	positive 2	control	4	right	no	no	0	no	round	0	Stallion	FM	1994																							
+Eclar	negative 2	control	1	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	1994																							
+Eclar	negative 2	control	2	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	1994																							
+Eclar	negative 2	control	3	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	1994																							
+Eclar	negative 2	control	4	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	1994																							
+Eclar	positive 1	treatment	1	right	no	no	0	no	round	0	Stallion	FM	1994																							
+Eclar	positive 1	treatment	2	right	no	no	0	no	weakly	0	Stallion	FM	1994																							
+Eclar	positive 1	treatment	3	right	no	no	0	no	round	0	Stallion	FM	1994																							
+Eclar	positive 1	treatment	4	right	no	yes	0	no	round	0	Stallion	FM	1994																							
+Eclar	negative 1	treatment	1	left	no	yes	0	no	round	0	Stallion	FM	1994																							
+Eclar	negative 1	treatment	2	left	no	yes	0	no	round	0	Stallion	FM	1994																							
+Eclar	negative 1	treatment	3	right	strong	yes	4	strong	strongly	32.94	Stallion	FM	1994																							
+Eclar	negative 1	treatment	4	left	no	yes	0	no	round	0	Stallion	FM	1994																							
+Eclar	positive 2	treatment	1	right	no	no	0	no	round	0	Stallion	FM	1994																							
+Eclar	positive 2	treatment	2	right	no	yes	0	no	round	0	Stallion	FM	1994																							
+Eclar	positive 2	treatment	3	right	no	no	0	no	round	0	Stallion	FM	1994																							
+Eclar	positive 2	treatment	4	right	no	no	0	no	weakly	0	Stallion	FM	1994																							
+Eclar	negative 2	treatment	1	left	no	no	0	no	weakly	0	Stallion	FM	1994																							
+Eclar	negative 2	treatment	2	left	no	yes	0	no	weakly	0	Stallion	FM	1994																							
+Eclar	negative 2	treatment	3	left	no	yes	0	no	weakly	0	Stallion	FM	1994																							
+Eclar	negative 2	treatment	4	left	no	yes	0	no	weakly	0	Stallion	FM	1994																							
+Ekimov Sitte	positive 1	control	1	left	no	no	0	no	weakly	0	Stallion	Belgian WB	2010																							
+Ekimov Sitte	positive 1	control	2	left	no	no	0	no	weakly	0	Stallion	Belgian WB	2010																							
+Ekimov Sitte	positive 1	control	3	left	no	no	0	no	weakly	0	Stallion	Belgian WB	2010																							
+Ekimov Sitte	positive 1	control	4	left	medium	no	n.a.	weak	weakly	n.a.	Stallion	Belgian WB	2010																							
+Ekimov Sitte	negative 1	control	1	right	strong	no	4	strong	strongly	26.55	Stallion	Belgian WB	2010																							
+Ekimov Sitte	negative 1	control	2	left	medium	no	4	weak	weakly	24.02	Stallion	Belgian WB	2010																							
+Ekimov Sitte	negative 1	control	3	left	medium	no	3	weak	weakly	22.24	Stallion	Belgian WB	2010																							
+Ekimov Sitte	negative 1	control	4	left	medium	no	3	weak	weakly	24.31	Stallion	Belgian WB	2010																							
+Ekimov Sitte	positive 2	control	1	left	medium	no	n.a.	weak	weakly	n.a.	Stallion	Belgian WB	2010																							
+Ekimov Sitte	positive 2	control	2	left	medium	no	n.a.	weak	weakly	26.88	Stallion	Belgian WB	2010																							
+Ekimov Sitte	positive 2	control	3	left	medium	no	n.a.	weak	weakly	27.92	Stallion	Belgian WB	2010																							
+Ekimov Sitte	positive 2	control	4	left	medium	no	n.a.	weak	weakly	30.43	Stallion	Belgian WB	2010																							
+Ekimov Sitte	negative 2	control	1	right	medium	no	2	weak	weakly	n.a.	Stallion	Belgian WB	2010																							
+Ekimov Sitte	negative 2	control	2	right	medium	no	1	weak	weakly	28.91	Stallion	Belgian WB	2010																							
+Ekimov Sitte	negative 2	control	3	right	medium	no	1	weak	weakly	27.51	Stallion	Belgian WB	2010																							
+Ekimov Sitte	negative 2	control	4	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	Belgian WB	2010																							
+Ekimov Sitte	positive 1	treatment	1	right	no	yes	0	no	weakly	0	Stallion	Belgian WB	2010																							
+Ekimov Sitte	positive 1	treatment	2	right	no	no	0	no	weakly	0	Stallion	Belgian WB	2010																							
+Ekimov Sitte	positive 1	treatment	3	right	no	no	0	no	weakly	0	Stallion	Belgian WB	2010																							
+Ekimov Sitte	positive 1	treatment	4	left	medium	no	3	weak	weakly	31.75	Stallion	Belgian WB	2010																							
+Ekimov Sitte	negative 1	treatment	1	right	medium	no	3	weak	weakly	20.93	Stallion	Belgian WB	2010																							
+Ekimov Sitte	negative 1	treatment	2	left	medium	no	2	weak	weakly	23.49	Stallion	Belgian WB	2010																							
+Ekimov Sitte	negative 1	treatment	3	left	medium	no	4	weak	weakly	29.61	Stallion	Belgian WB	2010																							
+Ekimov Sitte	negative 1	treatment	4	left	medium	no	3	weak	weakly	37.16	Stallion	Belgian WB	2010																							
+Ekimov Sitte	positive 2	treatment	1	left	medium	no	n.a.	weak	weakly	30.28	Stallion	Belgian WB	2010																							
+Ekimov Sitte	positive 2	treatment	2	left	no	no	0	no	weakly	0	Stallion	Belgian WB	2010																							
+Ekimov Sitte	positive 2	treatment	3	left	medium	no	3	weak	weakly	15.91	Stallion	Belgian WB	2010																							
+Ekimov Sitte	positive 2	treatment	4	left	medium	no	n.a.	weak	weakly	22.19	Stallion	Belgian WB	2010																							
+Ekimov Sitte	negative 2	treatment	1	left	medium	no	3	weak	weakly	27.16	Stallion	Belgian WB	2010																							
+Ekimov Sitte	negative 2	treatment	2	left	medium	no	3	weak	weakly	26.47	Stallion	Belgian WB	2010																							
+Ekimov Sitte	negative 2	treatment	3	left	no	no	0	no	weakly	0	Stallion	Belgian WB	2010																							
+Ekimov Sitte	negative 2	treatment	4	left	medium	no	2	weak	weakly	24.75	Stallion	Belgian WB	2010																							
+Esperanzo	positive 1	control	1	right	no	yes	0	no	round	0	Stallion	FM	2003																							
+Esperanzo	positive 1	control	2	right	no	yes	0	no	round	0	Stallion	FM	2003																							
+Esperanzo	positive 1	control	3	right	no	yes	0	no	round	0	Stallion	FM	2003																							
+Esperanzo	positive 1	control	4	right	no	yes	0	no	round	0	Stallion	FM	2003																							
+Esperanzo	negative 1	control	1	right	no	yes	0	no	round	0	Stallion	FM	2003																							
+Esperanzo	negative 1	control	2	right	no	yes	0	no	round	0	Stallion	FM	2003																							
+Esperanzo	negative 1	control	3	right	no	no	0	no	weakly	0	Stallion	FM	2003																							
+Esperanzo	negative 1	control	4	right	no	no	0	no	round	0	Stallion	FM	2003																							
+Esperanzo	positive 2	control	1	left	medium	no	2	weak	round	25.02	Stallion	FM	2003																							
+Esperanzo	positive 2	control	2	left	medium	yes	2	weak	weakly	26.1	Stallion	FM	2003																							
+Esperanzo	positive 2	control	3	left	medium	no	3	strong	strongly	31.01	Stallion	FM	2003																							
+Esperanzo	positive 2	control	4	left	medium	no	3	weak	weakly	28.95	Stallion	FM	2003																							
+Esperanzo	negative 2	control	1	right	no	yes	0	no	round	0	Stallion	FM	2003																							
+Esperanzo	negative 2	control	2	right	no	no	0	no	round	0	Stallion	FM	2003																							
+Esperanzo	negative 2	control	3	right	no	no	0	no	round	0	Stallion	FM	2003																							
+Esperanzo	negative 2	control	4	right	no	no	0	no	round	0	Stallion	FM	2003																							
+Esperanzo	positive 1	treatment	1	right	medium	no	n.a.	weak	round	n.a.	Stallion	FM	2003																							
+Esperanzo	positive 1	treatment	2	right	medium	no	1	weak	weakly	28.68	Stallion	FM	2003																							
+Esperanzo	positive 1	treatment	3	right	no	no	0	no	weakly	0	Stallion	FM	2003																							
+Esperanzo	positive 1	treatment	4	right	medium	yes	3	weak	weakly	22.57	Stallion	FM	2003																							
+Esperanzo	negative 1	treatment	1	left	medium	yes	2	strong	weakly	23.37	Stallion	FM	2003																							
+Esperanzo	negative 1	treatment	2	left	medium	yes	4	strong	weakly	24.14	Stallion	FM	2003																							
+Esperanzo	negative 1	treatment	3	left	strong	yes	2	strong	weakly	25.71	Stallion	FM	2003																							
+Esperanzo	negative 1	treatment	4	right	no	no	0	no	weakly	0	Stallion	FM	2003																							
+Esperanzo	positive 2	treatment	1	left	medium	no	2	weak	round	23.86	Stallion	FM	2003																							
+Esperanzo	positive 2	treatment	2	left	medium	no	n.a.	weak	round	22.54	Stallion	FM	2003																							
+Esperanzo	positive 2	treatment	3	left	medium	yes	n.a.	weak	round	n.a.	Stallion	FM	2003																							
+Esperanzo	positive 2	treatment	4	left	medium	no	2	weak	round	19.01	Stallion	FM	2003																							
+Esperanzo	negative 2	treatment	1	left	medium	yes	2	weak	round	18.97	Stallion	FM	2003																							
+Esperanzo	negative 2	treatment	2	left	medium	yes	2	weak	round	23.7	Stallion	FM	2003																							
+Esperanzo	negative 2	treatment	3	left	medium	yes	2	weak	round	20.75	Stallion	FM	2003																							
+Esperanzo	negative 2	treatment	4	left	medium	yes	2	weak	round	23.47	Stallion	FM	2003																							
+Hall	positive 1	control	1	left	no	no	0	no	weakly	0	Stallion	FM	2006																							
+Hall	positive 1	control	2	left	no	no	0	no	weakly	0	Stallion	FM	2006																							
+Hall	positive 1	control	3	left	no	no	0	no	weakly	0	Stallion	FM	2006																							
+Hall	positive 1	control	4	left	no	no	0	no	round	0	Stallion	FM	2006																							
+Hall	negative 1	control	1	left	no	no	0	no	weakly	0	Stallion	FM	2006																							
+Hall	negative 1	control	2	left	no	no	0	no	round	0	Stallion	FM	2006																							
+Hall	negative 1	control	3	left	no	no	0	no	weakly	0	Stallion	FM	2006																							
+Hall	negative 1	control	4	left	no	no	0	no	strongly	0	Stallion	FM	2006																							
+Hall	positive 2	control	1	right	medium	no	1	weak	weakly	39.68	Stallion	FM	2006																							
+Hall	positive 2	control	2	left	no	no	0	no	round	0	Stallion	FM	2006																							
+Hall	positive 2	control	3	left	no	no	0	no	strongly	0	Stallion	FM	2006																							
+Hall	positive 2	control	4	right	n.a.	no	n.a.	n.a.	weakly	n.a.	Stallion	FM	2006																							
+Hall	negative 2	control	1	left	no	yes	0	no	weakly	0	Stallion	FM	2006																							
+Hall	negative 2	control	2	left	no	yes	0	no	weakly	0	Stallion	FM	2006																							
+Hall	negative 2	control	3	left	no	yes	0	no	weakly	0	Stallion	FM	2006																							
+Hall	negative 2	control	4	left	no	no	0	no	weakly	0	Stallion	FM	2006																							
+Hall	positive 1	treatment	1	right	medium	no	1	weak	strongly	31.7	Stallion	FM	2006																							
+Hall	positive 1	treatment	2	right	medium	no	1	weak	weakly	29.85	Stallion	FM	2006																							
+Hall	positive 1	treatment	3	right	medium	no	1	weak	strongly	27.18	Stallion	FM	2006																							
+Hall	positive 1	treatment	4	right	medium	no	1	weak	strongly	28.54	Stallion	FM	2006																							
+Hall	negative 1	treatment	1	left	no	yes	0	no	weakly	0	Stallion	FM	2006																							
+Hall	negative 1	treatment	2	left	medium	no	n.a.	weak	weakly	n.a.	Stallion	FM	2006																							
+Hall	negative 1	treatment	3	left	no	no	0	no	round	0	Stallion	FM	2006																							
+Hall	negative 1	treatment	4	left	no	no	0	no	weakly	0	Stallion	FM	2006																							
+Hall	positive 2	treatment	1	left	no	no	0	no	round	0	Stallion	FM	2006																							
+Hall	positive 2	treatment	2	left	no	no	0	no	weakly	0	Stallion	FM	2006																							
+Hall	positive 2	treatment	3	left	no	no	0	no	round	0	Stallion	FM	2006																							
+Hall	positive 2	treatment	4	left	no	no	0	no	round	0	Stallion	FM	2006																							
+Hall	negative 2	treatment	1	left	no	no	0	no	round	0	Stallion	FM	2006																							
+Hall	negative 2	treatment	2	left	no	yes	0	no	round	0	Stallion	FM	2006																							
+Hall	negative 2	treatment	3	left	no	yes	0	no	round	0	Stallion	FM	2006																							
+Hall	negative 2	treatment	4	right	medium	yes	1	strong	weakly	28.14	Stallion	FM	2006																							
+Hombre	positive 1	control	1	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	2002																							
+Hombre	positive 1	control	2	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	2002																							
+Hombre	positive 1	control	3	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	2002																							
+Hombre	positive 1	control	4	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	2002																							
+Hombre	negative 1	control	1	left	no	no	0	no	strongly	0	Stallion	FM	2002																							
+Hombre	negative 1	control	2	left	no	yes	0	no	weakly	0	Stallion	FM	2002																							
+Hombre	negative 1	control	3	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	2002																							
+Hombre	negative 1	control	4	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	2002																							
+Hombre	positive 2	control	1	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	2002																							
+Hombre	positive 2	control	2	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	2002																							
+Hombre	positive 2	control	3	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	2002																							
+Hombre	positive 2	control	4	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	2002																							
+Hombre	negative 2	control	1	left	no	yes	0	no	weakly 	0	Stallion	FM	2002																							
+Hombre	negative 2	control	2	left	no	yes	0	no	weakly	0	Stallion	FM	2002																							
+Hombre	negative 2	control	3	left	no	yes	0	no	weakly	0	Stallion	FM	2002																							
+Hombre	negative 2	control	4	left	no	yes	0	no	weakly	0	Stallion	FM	2002																							
+Hombre	positive 1	treatment	1	left	no	yes	0	no	weakly	0	Stallion	FM	2002																							
+Hombre	positive 1	treatment	2	right	strong	yes	2	strong	strongly	41.81	Stallion	FM	2002																							
+Hombre	positive 1	treatment	3	left	no	no	0	no	round	0	Stallion	FM	2002																							
+Hombre	positive 1	treatment	4	left	no	yes	0	no	weakly	0	Stallion	FM	2002																							
+Hombre	negative 1	treatment	1	left	no	yes	0	no	round	0	Stallion	FM	2002																							
+Hombre	negative 1	treatment	2	left	no	yes	0	no	round	0	Stallion	FM	2002																							
+Hombre	negative 1	treatment	3	left	no	yes	0	no	n.a.	0	Stallion	FM	2002																							
+Hombre	negative 1	treatment	4	left	no	yes	0	no	round	0	Stallion	FM	2002																							
+Hombre	positive 2	treatment	1	left	no	no	0	no	weakly	0	Stallion	FM	2002																							
+Hombre	positive 2	treatment	2	left	no	no	0	no	weakly	0	Stallion	FM	2002																							
+Hombre	positive 2	treatment	3	left	no	no	0	no	weakly	0	Stallion	FM	2002																							
+Hombre	positive 2	treatment	4	left	no	no	0	no	weakly	0	Stallion	FM	2002																							
+Hombre	negative 2	treatment	1	right	strong	yes	3	strong	strongly	36.37	Stallion	FM	2002																							
+Hombre	negative 2	treatment	2	right	medium	no	1	weak	strongly	35.7	Stallion	FM	2002																							
+Hombre	negative 2	treatment	3	right	medium	yes	1	weak	weakly	30.64	Stallion	FM	2002																							
+Hombre	negative 2	treatment	4	right	medium	yes	1	weak	strongly	37.11	Stallion	FM	2002																							
+Lariboy	positive 1	control	1	right	medium	no	4	n.a.	weakly	22.98	Stallion	FM	2003																							
+Lariboy	positive 1	control	2	right	strong	yes	4	strong	n.a.	39.67	Stallion	FM	2003																							
+Lariboy	positive 1	control	3	right	strong	yes	4	strong	round	34.68	Stallion	FM	2003																							
+Lariboy	positive 1	control	4	right	strong	yes	4	strong	weakly	32.25	Stallion	FM	2003																							
+Lariboy	negative 1	control	1	right	medium	no	4	weak	round	30.56	Stallion	FM	2003																							
+Lariboy	negative 1	control	2	right	strong	yes	4	strong	round	31.63	Stallion	FM	2003																							
+Lariboy	negative 1	control	3	right	strong	no	4	strong	round	25.28	Stallion	FM	2003																							
+Lariboy	negative 1	control	4	right	strong	no	4	strong	round	34.73	Stallion	FM	2003																							
+Lariboy	positive 2	control	1	left	medium	no	4	weak	weakly	30.36	Stallion	FM	2003																							
+Lariboy	positive 2	control	2	left	medium	yes	4	weak	round	27.5	Stallion	FM	2003																							
+Lariboy	positive 2	control	3	left	strong	no	3	weak	weakly	33.16	Stallion	FM	2003																							
+Lariboy	positive 2	control	4	left	medium	no	4	weak	weakly	26.78	Stallion	FM	2003																							
+Lariboy	negative 2	control	1	left	strong	yes	4	strong	weakly	38.98	Stallion	FM	2003																							
+Lariboy	negative 2	control	2	right	strong	yes	4	strong	n.a.	42.52	Stallion	FM	2003																							
+Lariboy	negative 2	control	3	right	strong	no	4	strong	strongly	30.06	Stallion	FM	2003																							
+Lariboy	negative 2	control	4	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	2003																							
+Lariboy	positive 1	treatment	1	right	strong	yes	4	strong	weakly	36.39	Stallion	FM	2003																							
+Lariboy	positive 1	treatment	2	right	strong	yes	3	strong	weakly	36.22	Stallion	FM	2003																							
+Lariboy	positive 1	treatment	3	right	strong	yes	3	strong	round	33.01	Stallion	FM	2003																							
+Lariboy	positive 1	treatment	4	right	strong	yes	4	strong	round	36.98	Stallion	FM	2003																							
+Lariboy	negative 1	treatment	1	left	strong	yes	5	strong	weakly	36.52	Stallion	FM	2003																							
+Lariboy	negative 1	treatment	2	left	strong	yes	6	strong	weakly	39.09	Stallion	FM	2003																							
+Lariboy	negative 1	treatment	3	left	strong	yes	4	strong	weakly	36.71	Stallion	FM	2003																							
+Lariboy	negative 1	treatment	4	left	strong	yes	5	strong	weakly	36	Stallion	FM	2003																							
+Lariboy	positive 2	treatment	1	left	medium	no	3	weak	round	31.87	Stallion	FM	2003																							
+Lariboy	positive 2	treatment	2	left	strong	no	5	weak	round	25.68	Stallion	FM	2003																							
+Lariboy	positive 2	treatment	3	left	strong	no	3	strong	weakly	29.2	Stallion	FM	2003																							
+Lariboy	positive 2	treatment	4	left	medium	no	3	strong	weakly	32.17	Stallion	FM	2003																							
+Lariboy	negative 2	treatment	1	left	strong	yes	4	strong	weakly	39.52	Stallion	FM	2003																							
+Lariboy	negative 2	treatment	2	right	strong	yes	4	strong	round	30.68	Stallion	FM	2003																							
+Lariboy	negative 2	treatment	3	right	strong	yes	4	strong	round	40.85	Stallion	FM	2003																							
+Lariboy	negative 2	treatment	4	right	medium	yes	4	weak	round	34.29	Stallion	FM	2003																							
+L'Aura	positive 1	control	1	right	medium	no	1	strong	weakly	22.17	Stallion	FM	2002																							
+L'Aura	positive 1	control	2	right	medium	no	1	strong	weakly	22.22	Stallion	FM	2002																							
+L'Aura	positive 1	control	3	right	medium	yes	2	strong	strongly	29.13	Stallion	FM	2002																							
+L'Aura	positive 1	control	4	right	medium	yes	1	strong	strongly	28.44	Stallion	FM	2002																							
+L'Aura	negative 1	control	1	right	medium	yes	n.a.	weak	round	20.66	Stallion	FM	2002																							
+L'Aura	negative 1	control	2	right	medium	yes	n.a.	weak	weakly	n.a.	Stallion	FM	2002																							
+L'Aura	negative 1	control	3	left	medium	yes	n.a.	weak	round	21.34	Stallion	FM	2002																							
+L'Aura	negative 1	control	4	left	no	yes	0	no	n.a.	0	Stallion	FM	2002																							
+L'Aura	positive 2	control	1	right	medium	yes	1	weak	weakly	35.44	Stallion	FM	2002																							
+L'Aura	positive 2	control	2	right	medium	yes	1	weak	weakly	33.62	Stallion	FM	2002																							
+L'Aura	positive 2	control	3	right	medium	yes	1	weak	weakly	26.9	Stallion	FM	2002																							
+L'Aura	positive 2	control	4	right	strong	yes	n.a.	strong	strongly	41.51	Stallion	FM	2002																							
+L'Aura	negative 2	control	1	right	medium	no	1	strong	strongly	25.58	Stallion	FM	2002																							
+L'Aura	negative 2	control	2	right	no	yes	0	no	weakly	0	Stallion	FM	2002																							
+L'Aura	negative 2	control	3	right	medium	no	1	weak	weakly	25.48	Stallion	FM	2002																							
+L'Aura	negative 2	control	4	right	medium	no	n.a.	weak	weakly	24.82	Stallion	FM	2002																							
+L'Aura	positive 1	treatment	1	right	medium	no	1	weak	weakly	22.2	Stallion	FM	2002																							
+L'Aura	positive 1	treatment	2	right	medium	no	1	weak	weakly	22.82	Stallion	FM	2002																							
+L'Aura	positive 1	treatment	3	right	medium	yes	1	strong	weakly	17.72	Stallion	FM	2002																							
+L'Aura	positive 1	treatment	4	left	no	yes	0	no	weakly	0	Stallion	FM	2002																							
+L'Aura	negative 1	treatment	1	left	strong	no	n.a.	strong	weakly	31.84	Stallion	FM	2002																							
+L'Aura	negative 1	treatment	2	right	medium	yes	1	weak	weakly	21.34	Stallion	FM	2002																							
+L'Aura	negative 1	treatment	3	right	medium	yes	n.a.	weak	weakly	n.a.	Stallion	FM	2002																							
+L'Aura	negative 1	treatment	4	right	strong	yes	n.a.	strong	n.a.	18.98	Stallion	FM	2002																							
+L'Aura	positive 2	treatment	1	right	no	no	0	no	weakly	0	Stallion	FM	2002																							
+L'Aura	positive 2	treatment	2	right	 no	no	0	no	weakly	0	Stallion	FM	2002																							
+L'Aura	positive 2	treatment	3	right	no	no	0	no	weakly	0	Stallion	FM	2002																							
+L'Aura	positive 2	treatment	4	right	medium	no	n.a.	weak	weakly	n.a.	Stallion	FM	2002																							
+L'Aura	negative 2	treatment	1	right	medium	yes	3	weak	strongly	24.12	Stallion	FM	2002																							
+L'Aura	negative 2	treatment	2	right	medium	yes	3	weak	weakly	23.08	Stallion	FM	2002																							
+L'Aura	negative 2	treatment	3	right	medium	yes	4	weak	strongly	31.01	Stallion	FM	2002																							
+L'Aura	negative 2	treatment	4	right	strong	yes	2	strong	strongly	37.6	Stallion	FM	2002																							
+Nabucco	positive 1	control	1	right	strong	yes	4	strong	weakly	36.33	Stallion	FM	2005																							
+Nabucco	positive 1	control	2	right	strong	no	4	strong	weakly	36.46	Stallion	FM	2005																							
+Nabucco	positive 1	control	3	right	strong	yes	5	strong	weakly	32.59	Stallion	FM	2005																							
+Nabucco	positive 1	control	4	right	strong	no	5	strong	weakly	33	Stallion	FM	2005																							
+Nabucco	negative 1	control	1	left	strong	no	4	strong	round	29.11	Stallion	FM	2005																							
+Nabucco	negative 1	control	2	left	strong	yes	4	strong	round	30.15	Stallion	FM	2005																							
+Nabucco	negative 1	control	3	left	strong	yes	3	strong	round	32.06	Stallion	FM	2005																							
+Nabucco	negative 1	control	4	left	strong	no	3	strong	round	27.34	Stallion	FM	2005																							
+Nabucco	positive 2	control	1	right	strong	no	3	strong	strongly	32.74	Stallion	FM	2005																							
+Nabucco	positive 2	control	2	right	strong	no	3	strong	weakly	29.69	Stallion	FM	2005																							
+Nabucco	positive 2	control	3	right	strong	no	3	strong	weakly	32.37	Stallion	FM	2005																							
+Nabucco	positive 2	control	4	right	strong	no	3	strong	weakly	30.64	Stallion	FM	2005																							
+Nabucco	negative 2	control	1	left	strong	no	2	strong	round	27.14	Stallion	FM	2005																							
+Nabucco	negative 2	control	2	left	strong	no	2	strong	round	25.66	Stallion	FM	2005																							
+Nabucco	negative 2	control	3	left	medium	no	2	weak	round	27.04	Stallion	FM	2005																							
+Nabucco	negative 2	control	4	left	strong	no	2	strong	weakly	29.23	Stallion	FM	2005																							
+Nabucco	positive 1	treatment	1	right	strong	no	4	strong	weakly	32.13	Stallion	FM	2005																							
+Nabucco	positive 1	treatment	2	right	strong	no	4	strong	weakly	35.36	Stallion	FM	2005																							
+Nabucco	positive 1	treatment	3	right	medium	no	3	strong	weakly	32.56	Stallion	FM	2005																							
+Nabucco	positive 1	treatment	4	right	strong	no	5	strong	weakly	35.52	Stallion	FM	2005																							
+Nabucco	negative 1	treatment	1	left	strong	no	4	strong	strongly	30.95	Stallion	FM	2005																							
+Nabucco	negative 1	treatment	2	left	strong	no	4	strong	weakly	34.08	Stallion	FM	2005																							
+Nabucco	negative 1	treatment	3	left	strong	no	3	strong	weakly	31.7	Stallion	FM	2005																							
+Nabucco	negative 1	treatment	4	right	medium	no	4	strong	weakly	28.32	Stallion	FM	2005																							
+Nabucco	positive 2	treatment	1	right	strong	no	5	strong	weakly	31.37	Stallion	FM	2005																							
+Nabucco	positive 2	treatment	2	right	strong	no	4	strong	weakly	30.33	Stallion	FM	2005																							
+Nabucco	positive 2	treatment	3	right	strong	no	4	strong	weakly	28.77	Stallion	FM	2005																							
+Nabucco	positive 2	treatment	4	right	strong	no	4	strong	weakly	37.22	Stallion	FM	2005																							
+Nabucco	negative 2	treatment	1	left	strong	yes	4	strong	weakly	26.78	Stallion	FM	2005																							
+Nabucco	negative 2	treatment	2	left	strong	yes	4	strong	weakly	30.03	Stallion	FM	2005																							
+Nabucco	negative 2	treatment	3	left	strong	yes	5	strong	weakly	30.73	Stallion	FM	2005																							
+Nabucco	negative 2	treatment	4	left	strong	yes	5	strong	weakly	27.81	Stallion	FM	2005																							
+Newton	positive 1	control	1	right	no	yes	0	no	weakly	0	Stallion	FM	2011																							
+Newton	positive 1	control	2	right	no	yes	0	no	weakly	0	Stallion	FM	2011																							
+Newton	positive 1	control	3	right	no	no	0	no	round	0	Stallion	FM	2011																							
+Newton	positive 1	control	4	right	no	no	0	no	weakly	0	Stallion	FM	2011																							
+Newton	negative 1	control	1	left	medium	no	2	weak	weakly	36	Stallion	FM	2011																							
+Newton	negative 1	control	2	left	medium	no	3	strong	weakly	35.16	Stallion	FM	2011																							
+Newton	negative 1	control	3	left	medium	no	3	weak	weakly	36.56	Stallion	FM	2011																							
+Newton	negative 1	control	4	left	medium	no	3	strong	strongly	35.72	Stallion	FM	2011																							
+Newton	positive 2	control	1	right	medium	no	n.a.	weak	strongly	n.a.	Stallion	FM	2011																							
+Newton	positive 2	control	2	right	strong	no	2	strong	strongly	26.75	Stallion	FM	2011																							
+Newton	positive 2	control	3	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	2011																							
+Newton	positive 2	control	4	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	2011																							
+Newton	negative 2	control	1	right	no	yes	0	no	weakly	0	Stallion	FM	2011																							
+Newton	negative 2	control	2	right	no	no	0	no	weakly	0	Stallion	FM	2011																							
+Newton	negative 2	control	3	right	no	no	0	no	weakly	0	Stallion	FM	2011																							
+Newton	negative 2	control	4	right	no	yes	0	no	weakly	0	Stallion	FM	2011																							
+Newton	positive 1	treatment	1	left	no	yes	0	no	round	0	Stallion	FM	2011																							
+Newton	positive 1	treatment	2	left	no	yes	0	no	round	0	Stallion	FM	2011																							
+Newton	positive 1	treatment	3	left	no	yes	0	no	round	0	Stallion	FM	2011																							
+Newton	positive 1	treatment	4	left	no	no	0	no	weakly	0	Stallion	FM	2011																							
+Newton	negative 1	treatment	1	right	no	yes	0	no	round	0	Stallion	FM	2011																							
+Newton	negative 1	treatment	2	right	no	no	0	no	weakly	0	Stallion	FM	2011																							
+Newton	negative 1	treatment	3	right	no	yes	0	no	round	0	Stallion	FM	2011																							
+Newton	negative 1	treatment	4	right	no	yes	0	no	weakly	0	Stallion	FM	2011																							
+Newton	positive 2	treatment	1	right	no	no	0	no	weakly	0	Stallion	FM	2011																							
+Newton	positive 2	treatment	2	right	no	no	0	no	weakly	0	Stallion	FM	2011																							
+Newton	positive 2	treatment	3	right	no	yes	0	no	weakly	0	Stallion	FM	2011																							
+Newton	positive 2	treatment	4	right	no	no	0	no	round	0	Stallion	FM	2011																							
+Newton	negative 2	treatment	1	right	no	yes	0	no	round	0	Stallion	FM	2011																							
+Newton	negative 2	treatment	2	right	no	no	0	no	round	0	Stallion	FM	2011																							
+Newton	negative 2	treatment	3	right	no	no	0	no	round	0	Stallion	FM	2011																							
+Newton	negative 2	treatment	4	right	no	yes	0	no	round	0	Stallion	FM	2011																							
+Nick	positive 1	control	1	right	no	no	0	no	weakly	0	Stallion	FM	1999																							
+Nick	positive 1	control	2	right	no	no	0	no	weakly	0	Stallion	FM	1999																							
+Nick	positive 1	control	3	right	medium	no	2	weak	weakly	23.59	Stallion	FM	1999																							
+Nick	positive 1	control	4	left	medium	no	1	weak	weakly	27.31	Stallion	FM	1999																							
+Nick	negative 1	control	1	right	no	yes	0	no	weakly	0	Stallion	FM	1999																							
+Nick	negative 1	control	2	right	no	yes	0	no	weakly	0	Stallion	FM	1999																							
+Nick	negative 1	control	3	right	medium	no	2	weak	round	12.03	Stallion	FM	1999																							
+Nick	negative 1	control	4	right	no	yes	0	no	round	0	Stallion	FM	1999																							
+Nick	positive 2	control	1	right	no	no	0	no	weakly 	0	Stallion	FM	1999																							
+Nick	positive 2	control	2	right	no	no	0	no	weakly	0	Stallion	FM	1999																							
+Nick	positive 2	control	3	right	no	no	0	no	weakly	0	Stallion	FM	1999																							
+Nick	positive 2	control	4	right	no	no	0	no	round	0	Stallion	FM	1999																							
+Nick	negative 2	control	1	left	no	yes	0	no	weakly	0	Stallion	FM	1999																							
+Nick	negative 2	control	2	left	no	yes	0	no	weakly	0	Stallion	FM	1999																							
+Nick	negative 2	control	3	left	no	no	0	no	weakly	0	Stallion	FM	1999																							
+Nick	negative 2	control	4	left	no	yes	0	no	weakly	0	Stallion	FM	1999																							
+Nick	positive 1	treatment	1	right	no	no	0	no	weakly	0	Stallion	FM	1999																							
+Nick	positive 1	treatment	2	right	no	no	0	no	weakly	0	Stallion	FM	1999																							
+Nick	positive 1	treatment	3	right	medium	no	2	weak	weakly	28.56	Stallion	FM	1999																							
+Nick	positive 1	treatment	4	right	medium	yes	2	weak	weakly	28.54	Stallion	FM	1999																							
+Nick	negative 1	treatment	1	right	no	yes	0	no	weakly	0	Stallion	FM	1999																							
+Nick	negative 1	treatment	2	right	no	yes	0	no	weakly	0	Stallion	FM	1999																							
+Nick	negative 1	treatment	3	left	no	no	0	no	round	0	Stallion	FM	1999																							
+Nick	negative 1	treatment	4	left	no	yes	0	no	round	0	Stallion	FM	1999																							
+Nick	positive 2	treatment	1	right	no	no	0	no	weakly	0	Stallion	FM	1999																							
+Nick	positive 2	treatment	2	right	no	no	0	no	weakly	0	Stallion	FM	1999																							
+Nick	positive 2	treatment	3	right	medium	no	2	weak	weakly	21.15	Stallion	FM	1999																							
+Nick	positive 2	treatment	4	right	medium	no	2	weak	weakly	19.19	Stallion	FM	1999																							
+Nick	negative 2	treatment	1	right	no	yes	0	no	weakly	0	Stallion	FM	1999																							
+Nick	negative 2	treatment	2	left	no	no	0	no	round	0	Stallion	FM	1999																							
+Nick	negative 2	treatment	3	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	1999																							
+Nick	negative 2	treatment	4	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	1999																							
+Quistar	positive 1	control	1	left	strong	yes	2	strong	weakly	21.25	Stallion	FM	1997																							
+Quistar	positive 1	control	2	left	medium	yes	3	weak	weakly	20.05	Stallion	FM	1997																							
+Quistar	positive 1	control	3	left	medium	yes	n.a.	weak	round	18.02	Stallion	FM	1997																							
+Quistar	positive 1	control	4	left	medium	yes	3	weak	round	20.03	Stallion	FM	1997																							
+Quistar	negative 1	control	1	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	1997																							
+Quistar	negative 1	control	2	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	1997																							
+Quistar	negative 1	control	3	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	1997																							
+Quistar	negative 1	control	4	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	1997																							
+Quistar	positive 2	control	1	right	strong	no	3	strong	strongly	29.34	Stallion	FM	1997																							
+Quistar	positive 2	control	2	left	strong	no	4	strong	strongly	33.47	Stallion	FM	1997																							
+Quistar	positive 2	control	3	left	strong	no	4	strong	strongly	33.36	Stallion	FM	1997																							
+Quistar	positive 2	control	4	left	strong	no	5	strong	strongly	31.88	Stallion	FM	1997																							
+Quistar	negative 2	control	1	left	strong	no	5	strong	strongly	24.07	Stallion	FM	1997																							
+Quistar	negative 2	control	2	left	strong	yes	4	strong	weakly	25.2	Stallion	FM	1997																							
+Quistar	negative 2	control	3	left	strong	no	5	strong	strongly	30.63	Stallion	FM	1997																							
+Quistar	negative 2	control	4	left	strong	yes	4	strong	strongly	24.27	Stallion	FM	1997																							
+Quistar	positive 1	treatment	1	right	strong	yes	3	strong	n.a.	n.a.	Stallion	FM	1997																							
+Quistar	positive 1	treatment	2	right	medium	yes	4	weak	round	n.a.	Stallion	FM	1997																							
+Quistar	positive 1	treatment	3	right	medium	yes	4	weak	weakly	25.11	Stallion	FM	1997																							
+Quistar	positive 1	treatment	4	right	strong	yes	4	strong	round	27.82	Stallion	FM	1997																							
+Quistar	negative 1	treatment	1	right	strong	no	3	strong	weakly	28.09	Stallion	FM	1997																							
+Quistar	negative 1	treatment	2	right	strong	no	3	strong	weakly	23.63	Stallion	FM	1997																							
+Quistar	negative 1	treatment	3	right	strong	no	3	strong	weakly	26.97	Stallion	FM	1997																							
+Quistar	negative 1	treatment	4	right	strong	no	2	strong	weakly	30.06	Stallion	FM	1997																							
+Quistar	positive 2	treatment	1	right	medium	no	3	weak	round	16.81	Stallion	FM	1997																							
+Quistar	positive 2	treatment	2	right	medium	yes	2	weak	round	15.22	Stallion	FM	1997																							
+Quistar	positive 2	treatment	3	right	medium	no	2	weak	weakly	14.61	Stallion	FM	1997																							
+Quistar	positive 2	treatment	4	right	medium	no	2	strong	weakly	15.86	Stallion	FM	1997																							
+Quistar	negative 2	treatment	1	left	medium	yes	4	strong	weakly	21.31	Stallion	FM	1997																							
+Quistar	negative 2	treatment	2	left	strong	yes	5	strong	round	24.95	Stallion	FM	1997																							
+Quistar	negative 2	treatment	3	left	strong	no	6	strong	weakly	29.93	Stallion	FM	1997																							
+Quistar	negative 2	treatment	4	left	strong	yes	n.a.	strong	weakly	23.7	Stallion	FM	1997																							
+Rican Way	positive 1	control	1	left	medium	no	2	weak	weakly	28.35	Stallion	French Trotter	2005																							
+Rican Way	positive 1	control	2	left	medium	yes	3	weak	weakly	27.28	Stallion	French Trotter	2005																							
+Rican Way	positive 1	control	3	left	medium	yes	2	weak	weakly	25.5	Stallion	French Trotter	2005																							
+Rican Way	positive 1	control	4	left	medium	yes	2	weak	weakly	n.a.	Stallion	French Trotter	2005																							
+Rican Way	negative 1	control	1	right	medium	yes	2	weak	weakly	11.68	Stallion	French Trotter	2005																							
+Rican Way	negative 1	control	2	right	medium	no	3	strong	strongly	19.41	Stallion	French Trotter	2005																							
+Rican Way	negative 1	control	3	right	medium	no	3	weak	strongly	19.57	Stallion	French Trotter	2005																							
+Rican Way	negative 1	control	4	right	medium	no	2	weak	weakly	10.3	Stallion	French Trotter	2005																							
+Rican Way	positive 2	control	1	right	strong	no	3	strong	strongly	23.75	Stallion	French Trotter	2005																							
+Rican Way	positive 2	control	2	right	medium	yes	3	weak	strongly	23.2	Stallion	French Trotter	2005																							
+Rican Way	positive 2	control	3	right	medium	yes	n.a.	n.a.	strongly	25.1	Stallion	French Trotter	2005																							
+Rican Way	positive 2	control	4	right	medium	yes	3	weak	weakly	24.33	Stallion	French Trotter	2005																							
+Rican Way	negative 2	control	1	left	no	yes	0	no	round	0	Stallion	French Trotter	2005																							
+Rican Way	negative 2	control	2	left	no	no	0	no	weakly	0	Stallion	French Trotter	2005																							
+Rican Way	negative 2	control	3	left	no	no	0	no	weakly	0	Stallion	French Trotter	2005																							
+Rican Way	negative 2	control	4	right	strong	no	3	strong	strongly	22.67	Stallion	French Trotter	2005																							
+Rican Way	positive 1	treatment	1	right	medium	no	n.a.	weak	weakly	n.a.	Stallion	French Trotter	2005																							
+Rican Way	positive 1	treatment	2	right	medium	no	2	weak	weakly	n.a.	Stallion	French Trotter	2005																							
+Rican Way	positive 1	treatment	3	right	medium	yes	n.a.	weak	strongly	n.a.	Stallion	French Trotter	2005																							
+Rican Way	positive 1	treatment	4	right	medium	yes	2	weak	weakly	14.5	Stallion	French Trotter	2005																							
+Rican Way	negative 1	treatment	1	right	medium	no	3	strong	strongly	18.87	Stallion	French Trotter	2005																							
+Rican Way	negative 1	treatment	2	right	strong	no	3	strong	strongly	19.44	Stallion	French Trotter	2005																							
+Rican Way	negative 1	treatment	3	right	medium	yes	3	weak	weakly	15.41	Stallion	French Trotter	2005																							
+Rican Way	negative 1	treatment	4	right	medium	yes	2	strong	weakly	10.54	Stallion	French Trotter	2005																							
+Rican Way	positive 2	treatment	1	right	medium	no	3	weak	strongly	18.75	Stallion	French Trotter	2005																							
+Rican Way	positive 2	treatment	2	right	medium	no	2	weak	weakly	12.65	Stallion	French Trotter	2005																							
+Rican Way	positive 2	treatment	3	right	medium	no	3	strong	weakly	15.46	Stallion	French Trotter	2005																							
+Rican Way	positive 2	treatment	4	right	medium	no	3	weak	weakly	15.75	Stallion	French Trotter	2005																							
+Rican Way	negative 2	treatment	1	right	medium	yes	3	weak	weakly	21.3	Stallion	French Trotter	2005																							
+Rican Way	negative 2	treatment	2	right	medium	yes	3	weak	weakly	17.31	Stallion	French Trotter	2005																							
+Rican Way	negative 2	treatment	3	right	medium	yes	3	weak	weakly	12.47	Stallion	French Trotter	2005																							
+Rican Way	negative 2	treatment	4	right	medium	yes	3	weak	weakly	19.75	Stallion	French Trotter	2005																							
+Valentino	positive 1	control	1	right	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	positive 1	control	2	right	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	positive 1	control	3	right	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	positive 1	control	4	right	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	negative 1	control	1	right	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	negative 1	control	2	left	no	no	0	no	round	0	Stallion	FM	2000																							
+Valentino	negative 1	control	3	left	no	yes	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	negative 1	control	4	left	no	yes	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	positive 2	control	1	left	no	yes	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	positive 2	control	2	left	no	yes	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	positive 2	control	3	left	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	positive 2	control	4	left	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	negative 2	control	1	right	no	yes	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	negative 2	control	2	right	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	negative 2	control	3	right	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	negative 2	control	4	right	no	yes	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	positive 1	treatment	1	left	no	no	n.a.	no	round	n.a.	Stallion	FM	2000																							
+Valentino	positive 1	treatment	2	left	no	no	0	no	strongly	0	Stallion	FM	2000																							
+Valentino	positive 1	treatment	3	left	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	positive 1	treatment	4	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Stallion	FM	2000																							
+Valentino	negative 1	treatment	1	right	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	negative 1	treatment	2	left	medium	yes	n.a.	weak	weakly	26.36	Stallion	FM	2000																							
+Valentino	negative 1	treatment	3	left	medium	no	n.a.	weak	weakly	n.a.	Stallion	FM	2000																							
+Valentino	negative 1	treatment	4	left	no	yes	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	positive 2	treatment	1	left	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	positive 2	treatment	2	left	medium	no	1	weak	strongly	26.42	Stallion	FM	2000																							
+Valentino	positive 2	treatment	3	left	medium	no	1	weak	strongly	26.86	Stallion	FM	2000																							
+Valentino	positive 2	treatment	4	left	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	negative 2	treatment	1	right	no	yes	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	negative 2	treatment	2	right	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	negative 2	treatment	3	right	no	yes	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	negative 2	treatment	4	right	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Venus	positive 1	control	1	right	medium	yes	n.a.	weak	n.a.	n.a.	Mare	Selle français	2009																							
+Venus	positive 1	control	2	left	medium	no	n.a.	weak	n.a.	n.a.	Mare	Selle français	2009																							
+Venus	positive 1	control	3	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Mare	Selle français	2009																							
+Venus	positive 1	control	4	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Mare	Selle français	2009																							
+Venus	negative 1	control	1	left	medium	yes	3	weak	weakly	27.89	Mare	Selle français	2009																							
+Venus	negative 1	control	2	left	strong	no	4	strong	strongly	n.a. 	Mare	Selle français	2009																							
+Venus	negative 1	control	3	left	medium	no	5	weak	weakly	32.83	Mare	Selle français	2009																							
+Venus	negative 1	control	4	left	medium	no	n.a.	weak	weakly	26.57	Mare	Selle français	2009																							
+Venus	positive 2	control	1	left	medium	no	4	weak	weakly	30.72	Mare	Selle français	2009																							
+Venus	positive 2	control	2	left	medium	no	4	weak	weakly	28.8	Mare	Selle français	2009																							
+Venus	positive 2	control	3	left	medium	no	5	weak	weakly	31.8	Mare	Selle français	2009																							
+Venus	positive 2	control	4	left	medium	no	n.a.	weak	n.a.	37.01	Mare	Selle français	2009																							
+Venus	negative 2	control	1	left	medium	no	n.a.	weak	n.a.	n.a.	Mare	Selle français	2009																							
+Venus	negative 2	control	2	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Mare	Selle français	2009																							
+Venus	negative 2	control	3	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Mare	Selle français	2009																							
+Venus	negative 2	control	4	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Mare	Selle français	2009																							
+Venus	positive 1	treatment	1	left	medium	no	n.a.	weak	strongly	27.33	Mare	Selle français	2009																							
+Venus	positive 1	treatment	2	left	no	yes	0	no	weakly	0	Mare	Selle français	2009																							
+Venus	positive 1	treatment	3	left	no	yes	0	no	weakly	0	Mare	Selle français	2009																							
+Venus	positive 1	treatment	4	left	no	yes	0	no	weakly	0	Mare	Selle français	2009																							
+Venus	negative 1	treatment	1	right	no	yes	0	no	weakly	0	Mare	Selle français	2009																							
+Venus	negative 1	treatment	2	left	medium	yes	4	weak	weakly	n.a.	Mare	Selle français	2009																							
+Venus	negative 1	treatment	3	right	medium	yes	n.a.	weak	strongly	n.a.	Mare	Selle français	2009																							
+Venus	negative 1	treatment	4	left	medium	yes	5	weak	strongly	35.71	Mare	Selle français	2009																							
+Venus	positive 2	treatment	1	left	medium	yes	n.a.	weak	weakly	n.a.	Mare	Selle français	2009																							
+Venus	positive 2	treatment	2	left	medium	no	n.a.	weak	weakly	30.61	Mare	Selle français	2009																							
+Venus	positive 2	treatment	3	left	medium	yes	n.a.	weak	n.a.	n.a.	Mare	Selle français	2009																							
+Venus	positive 2	treatment	4	left	medium	yes	n.a.	weak	round	n.a.	Mare	Selle français	2009																							
+Venus	negative 2	treatment	1	left	medium	yes	4	weak	weakly	33.81	Mare	Selle français	2009																							
+Venus	negative 2	treatment	2	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	n.a.	Mare	Selle français	2009																							
+Venus	negative 2	treatment	3	left	medium	yes	4	weak	weakly	28.83	Mare	Selle français	2009																							
+Venus	negative 2	treatment	4	left	medium	yes	n.a.	weak	n.a.	n.a.	Mare	Selle français	2009																							
+Lariboy	negative 1	treatment	5	right	strong	no	3	strong	round	31.69	Stallion	FM	2003																							
+Lariboy	negative 1	treatment	6	right	strong	no	3	strong	round	34.04	Stallion	FM	2003																							
+Lariboy	negative 1	treatment	7	right	strong	no	4	strong	round	31.46	Stallion	FM	2003																							
+Lariboy	negative 1	treatment	8	right	strong	no	3	strong	round	30.29	Stallion	FM	2003																							
+Nick	positive 1	control	5	right	medium	no	2	weak	weakly	19.37	Stallion	FM	1999																							
+Newton	positive 1	treatment	5	right	no	no	0	no	weakly	0	Stallion	FM	2011																							
+Valentino	negative 1	control	5	left	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	negative 1	treatment	5	right	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	negative 1	treatment	6	right	no	no	0	no	weakly	0	Stallion	FM	2000																							
+Valentino	negative 1	treatment	7	left	medium	yes	n.a.	n.a.	weakly	n.a.	Stallion	FM	2000																							
+Nabucco	positive 1	treatment	5	left	strong	no	3	strong	round	35.18	Stallion	FM	2005																							
+Nabucco	positive 1	treatment	6	left	strong	no	3	strong	round	31.84	Stallion	FM	2005																							
+Damiano	negative 1	treatment	5	left	medium	no	1	weak	weakly	35.04	Stallion	FM	2004																							
+Damiano	negative 1	treatment	6	left	no	no	0	weak	weakly	0	Stallion	FM	2004																							
+Damiano	negative 1	treatment	7	right	medium	no	1	weak	weakly 	25.88	Stallion	FM	2004																							
+Damiano	negative 1	treatment	8	right	medium	yes	3	weak	strongly	29.9	Stallion	FM	2004																							
+L'Aura	negative 1	control	5	left	medium	yes	n.a.	weak	weakly	17.8	Stallion	FM	2002																							
+L'Aura	negative 1	control	6	left	no	no	0	no	round	0	Stallion	FM	2002																							
+L'Aura	negative 1	treatment	5	left	medium	no	n.a.	n.a.	weakly	30.62	Stallion	FM	2002																							
+Eclar	negative 1	treatment	5	right	no	yes	0	no	round	0	Stallion	FM	1994																							
+Nick	negative 2	control	5	right	medium	no	n.a.	weak	weakly	n.a.	Stallion	FM	1999																							
+Hombre	positive 1	treatment	5	left	no	yes	0	no	weakly	0	Stallion	FM	2002																							
+Lariboy	negative 2	treatment	5	right	strong	yes	4	strong	round	31.52	Stallion	FM	2003																							
+Ekimov Sitte	positive 1	treatment	5	left	medium	no	3	weak	weakly	25.72	Stallion	Belgian WB	2010																							
+Ekimov Sitte	positive 1	treatment	6	left	medium	no	3	weak	strongly	29.41	Stallion	Belgian WB	2010																							
+Ekimov Sitte	positive 1	treatment	7	left	strong	yes	4	weak	strongly	27.86	Stallion	Belgian WB	2010																							
+Venus	negative 1	treatment	5	left	medium	yes	5	weak	weakly	32.46	Mare	Selle français	2009																							
+Venus	negative 1	treatment	6	left	medium	no	n.a.	weak	n.a.	n.a.	Mare	Selle français	2009																							
+Ekimov Sitte	negative 1	control	5	left	medium	no	3	weak	weakly	19.84	Stallion	Belgian WB	2010																							
+L'Aura	positive 1	treatment	5	right	medium	no	1	strong	weakly	20.03	Stallion	FM	2002																							
+																																				
+																																				

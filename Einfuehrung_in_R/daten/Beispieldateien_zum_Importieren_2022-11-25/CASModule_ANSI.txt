@@ -1,0 +1,9 @@
+Modulname	Startdatum	Halbtage
+Deskriptive Statistik und Wahrscheinlichkeitsrechnung	18.09.2020	10
+Statistik-Software und Visualisierung von Daten	30.10.2020	7
+Schliessende Statistik	06.11.2020	6
+Einführung in lineare Modelle	26.02.2021	9
+Nichtparametrische Methoden	12.03.2021	4
+Einführung in die Klassifikation	30.04.2021	4
+Vertiefung lineare und verallgemeinerte lineare Modelle	21.05.2021	4
+Vertiefung Klassifikation und maschinelles Lernen	28.05.2021	4
